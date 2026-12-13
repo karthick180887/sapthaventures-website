@@ -1,0 +1,42 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/farmland-near/layout,_N_T_/farmland-near/[place]/layout,_N_T_/farmland-near/[place]/page,_N_T_/farmland-near/chikkaballapur"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/farmland-near/$d$place/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49248,
+            "slots": {
+              "children": {
+                "hints": 49312,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c47ca38cd2b24d2f3cd1bd246e99f80428190d0bce79873958fff9a2e98fb329/$/farmland-near/chikkaballapur",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/farmland-near/[place]/page"
+    },
+    "isFallback": false
+  }
+}

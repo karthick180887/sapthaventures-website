@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/what-is-managed-farmland/layout,_N_T_/what-is-managed-farmland/page,_N_T_/what-is-managed-farmland"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/what-is-managed-farmland/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/800239286161295cfcc005a95df069bcdd419b29a611c6183c2d9fb0154aca07/$/what-is-managed-farmland",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/what-is-managed-farmland/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/13awzy4day157.js"
+4:"/_next/static/chunks/1gsqr_laax_d8-f1.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[22016,["$3","$4"],""]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+9:300
+9:C
+10:X
+10:C
+a:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"bg-forest-900 text-white","children":["$","div",null,{"className":"shell flex min-h-[70svh] flex-col items-start justify-center pb-20 pt-40","children":[["$","h1",null,{"className":"h-display","children":"This path leads nowhere."}],["$","p",null,{"className":"mt-5 max-w-xl text-lg text-white/75","children":"The page you’re looking for has moved or no longer exists. Let’s get you back to the farm."}],["$","div",null,{"className":"mt-9 flex flex-wrap gap-4","children":[["$","$Lb",null,{"href":"/","className":"btn btn-ghost-light","children":"Back to home"}],["$","$Lb",null,{"href":"/farmlands","className":"btn btn-ghost-light","children":"Explore farmlands"}],["$","$Lb",null,{"href":"/contact#enquiry","className":"btn btn-ghost-light","children":"Contact us"}]]}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":"$10","s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":49218,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+17:X
+17:C
+1a:X
+1a:C
+0:{"t":{"t":{"s":"","h":49170,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d2016"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found | Saptha Ventures"}],["$","meta","1",{"name":"description","content":"Own managed farmland about two hours from Bengaluru. Sandalwood plantations, clear titles, 24/7 security and full farm management on the Karnataka–Andhra Pradesh border."}],["$","meta","2",{"name":"application-name","content":"Saptha Ventures"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","link","5",{"rel":"icon","href":"/icon.png?icon.10omvchwxsbvu.png","sizes":"32x32","type":"image/png"}],["$","$L15","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":"$17","s":"$9"}},"a":"$@18","u":"$@19","b":"83JmA-uiGuiW6xQr4qa1Z","r":"$1a"}
+e:null
+19:false
+18:null
+7:"$undefined"
+16:"$undefined"
+f:"$undefined"

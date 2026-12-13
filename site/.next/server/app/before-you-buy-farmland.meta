@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/before-you-buy-farmland/layout,_N_T_/before-you-buy-farmland/page,_N_T_/before-you-buy-farmland"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/before-you-buy-farmland/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/eb9eb57512f1f1150cf5f919bd98fad0b5765b489bf603bddec7535c266ea140/$/before-you-buy-farmland",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/before-you-buy-farmland/page"
+    },
+    "isFallback": false
+  }
+}

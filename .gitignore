@@ -1,0 +1,8 @@
+node_modules/
+.env*
+.DS_Store
+# build keys: never commit
+site/.next/prerender-manifest.json
+site/.next/server/preview-props.json
+site/.next/server/server-reference-manifest.json
+site/.next/server/server-reference-manifest.js

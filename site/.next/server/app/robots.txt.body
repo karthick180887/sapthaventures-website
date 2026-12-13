@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://www.sapthaventures.com
+Sitemap: https://www.sapthaventures.com/sitemap.xml
