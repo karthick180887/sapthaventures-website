@@ -4,7 +4,7 @@
 5:I[70119,["$3","$4"],"Header"]
 6:I[39756,["$3","$4"],"default"]
 7:I[37457,["$3","$4"],"default"]
-8:"/_next/static/chunks/0syrm_5v378dv.js"
+8:"/_next/static/chunks/0syrm_5v378dv-f2.js"
 9:I[22016,["$3","$4","$8"],""]
 a:I[5500,["$3","$4","$8"],"Image"]
 :HL["/_next/static/chunks/0q0uns-mhjz3z.css","style"]
@@ -40,5 +40,5 @@ f:["$","div",null,{"className":"grid grid-cols-2 gap-10 sm:grid-cols-3","childre
 1e:C
 1a:C
 1d:false
-1c:19722
+1c:19725
 19:"$undefined"

@@ -14,7 +14,7 @@ f:"$Sreact.suspense"
 9:X
 9:300
 12:X
-c:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$2","c",{"children":["$Ld",[["$","script","script-0",{"src":"/_next/static/chunks/0syrm_5v378dv.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":"$12","s":"$9"}}]]
+c:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$2","c",{"children":["$Ld",[["$","script","script-0",{"src":"/_next/static/chunks/0syrm_5v378dv-f2.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":"$12","s":"$9"}}]]
 a:[["children",{"s":{"n":"place","t":"d","k":null,"s":[]},"h":49250,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 1:[["children",{"s":"farmland-near","h":49218,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 19:X

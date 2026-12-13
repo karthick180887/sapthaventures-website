@@ -14,13 +14,13 @@ f:"$Sreact.suspense"
 9:X
 9:300
 12:X
-c:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$2","c",{"children":["$Ld",[["$","script","script-0",{"src":"/_next/static/chunks/0syrm_5v378dv.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":"$12","s":"$9"}}]]
+c:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$2","c",{"children":["$Ld",[["$","script","script-0",{"src":"/_next/static/chunks/0syrm_5v378dv-f2.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":"$12","s":"$9"}}]]
 a:[["children",{"s":{"n":"place","t":"d","k":null,"s":[]},"h":49250,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 1:[["children",{"s":"farmland-near","h":49218,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 19:X
 1c:X
 0:{"t":{"t":{"s":"","h":49170,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d2016"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":"$19","s":"$9"}},"a":"$@1a","u":"$@1b","b":"83JmA-uiGuiW6xQr4qa1Z","r":"$1c"}
-1d:"/_next/static/chunks/0syrm_5v378dv.js"
+1d:"/_next/static/chunks/0syrm_5v378dv-f2.js"
 1e:I[5500,["$3","$4","$1d"],"Image"]
 1f:I[22016,["$3","$4","$1d"],""]
 20:I[5014,["$3","$4","$1d"],"default"]
@@ -43,7 +43,7 @@ d:[["$","section",null,{"className":"relative isolate overflow-hidden bg-forest-
 28:["$","$L20",null,{"icon":"$24:props:children:props:children:1:0:props:children:0:props:children:0:props:children:1:props:children:props:icon","className":"size-4","aria-hidden":"true"}]
 29:["$","p",null,{"className":"max-w-3xl pb-7 text-muted","children":"Plots in Arogya Vana Phase 2 are priced at ₹299 per sq. ft. Ask our team for the plot sizes available now and the documents that go with them."}]
 2c:T49f,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Arogya Vana in Hindupur?","acceptedAnswer":{"@type":"Answer","text":"No. Arogya Vana is near Bagepalli, on the Karnataka–Andhra Pradesh border. It is in the same corridor as Hindupur, not in the town."}},{"@type":"Question","name":"Does farmland near Hindupur come under Andhra Pradesh or Karnataka?","acceptedAnswer":{"@type":"Answer","text":"Hindupur itself is in Andhra Pradesh. Because the border is close, check the state, village and survey number of each plot you look at, and confirm the rules for that state with a lawyer."}},{"@type":"Question","name":"Who looks after the land at Arogya Vana if I live elsewhere?","acceptedAnswer":{"@type":"Answer","text":"Saptha Ventures' team plants, maintains and secures the estate, so owners do not farm the land themselves. Phase 2 is run by the same team as Phase 1."}},{"@type":"Question","name":"What is the price at Arogya Vana Phase 2?","acceptedAnswer":{"@type":"Answer","text":"Plots in Arogya Vana Phase 2 are priced at ₹299 per sq. ft. Ask our team for the plot sizes available now and the documents that go with them."}}]}2a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2c"}}]
-1a:1717
+1a:1720
 b:"$undefined"
 7:"$undefined"
 18:"$undefined"
