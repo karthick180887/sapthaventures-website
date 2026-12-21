@@ -1,6 +1,6 @@
 2:"$Sreact.fragment"
 3:"/_next/static/chunks/13awzy4day157.js"
-4:"/_next/static/chunks/1gsqr_laax_d8-f1.js"
+4:"/_next/static/chunks/1gsqr_laax_d8-f6.js"
 5:I[39756,["$3","$4"],"default"]
 6:I[37457,["$3","$4"],"default"]
 b:I[22016,["$3","$4"],""]
@@ -24,7 +24,7 @@ a:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$2","c",{"children":[["$
 17:C
 1a:X
 1a:C
-0:{"t":{"t":{"s":"","h":49170,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d2016"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found | Saptha Ventures"}],["$","meta","1",{"name":"description","content":"Own managed farmland about two hours from Bengaluru. Sandalwood plantations, clear titles, 24/7 security and full farm management on the Karnataka–Andhra Pradesh border."}],["$","meta","2",{"name":"application-name","content":"Saptha Ventures"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","link","5",{"rel":"icon","href":"/icon.png?icon.10omvchwxsbvu.png","sizes":"32x32","type":"image/png"}],["$","$L15","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":"$17","s":"$9"}},"a":"$@18","u":"$@19","b":"83JmA-uiGuiW6xQr4qa1Z","r":"$1a"}
+0:{"t":{"t":{"s":"","h":49170,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d2016"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found | Saptha Ventures"}],["$","meta","1",{"name":"description","content":"Own managed farmland about two hours from Bengaluru. Sandalwood plantations, 24/7 security and full farm management on the Karnataka–Andhra Pradesh border."}],["$","meta","2",{"name":"application-name","content":"Saptha Ventures"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","link","5",{"rel":"icon","href":"/icon.png?icon.10omvchwxsbvu.png","sizes":"32x32","type":"image/png"}],["$","$L15","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":"$17","s":"$9"}},"a":"$@18","u":"$@19","b":"83JmA-uiGuiW6xQr4qa1Z","r":"$1a"}
 e:null
 19:false
 18:null

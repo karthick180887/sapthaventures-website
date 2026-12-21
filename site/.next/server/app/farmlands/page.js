@@ -1,5 +1,6 @@
 var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/farmlands/page.js")
 R.c("server/chunks/ssr/lib_content_ts_07bie2ob0u0rp._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__00_z2-1db-9xh._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_02t0jazcuh6ga.js")
 R.c("server/chunks/ssr/[root-of-the-server]__098-eg94gkx6u._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__03s38g7fsdgmc._.js")

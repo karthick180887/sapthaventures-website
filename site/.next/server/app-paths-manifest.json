@@ -23,5 +23,6 @@
   "/sandalwood-farmland/page": "app/sandalwood-farmland/page.js",
   "/sitemap.xml/route": "app/sitemap.xml/route.js",
   "/terms-and-conditions/page": "app/terms-and-conditions/page.js",
-  "/what-is-managed-farmland/page": "app/what-is-managed-farmland/page.js"
+  "/what-is-managed-farmland/page": "app/what-is-managed-farmland/page.js",
+  "/farmland-price-near-bangalore/page": "app/farmland-price-near-bangalore/page.js"
 }

@@ -1,0 +1,2 @@
+# site/ holds built files copied byte for byte from the live server: never convert line endings
+site/** -text
