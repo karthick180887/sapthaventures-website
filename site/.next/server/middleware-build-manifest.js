@@ -261,6 +261,17 @@ globalThis.__BUILD_MANIFEST = {
       "runtimeModuleIds": [
         94553
       ]
+    },
+    "/farmland-near-bangalore-by-budget/page": {
+      "otherChunks": [
+        "static/chunks/0uk63h0tuavo5.js",
+        "static/chunks/3mwm0pfu8c8me.js",
+        "static/chunks/0x3zgld0yn029.js",
+        "static/chunks/2fuxlcqleg9x-.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
     }
   },
   "chunkLoadingGlobal": "TURBOPACK"
