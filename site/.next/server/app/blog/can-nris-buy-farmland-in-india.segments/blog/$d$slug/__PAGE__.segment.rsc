@@ -29,7 +29,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":null,"s":[]},"h":49250,"d":{"r":["$"
 19:C
 1c:C
 12:C
-21:T1cb4,
+21:T1d04,
 <p><strong>The short answer: no, not by purchase.</strong> The Reserve Bank of India's rules let NRIs and OCIs buy property in India other than agricultural land, farmhouses and plantation property. They can inherit agricultural land, and can sell or gift it only to a person resident in India. Rules change and your residential status matters, so confirm your own position with a lawyer or your bank. Source: <a href="https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=117">RBI FAQ on purchase of immovable property</a>, updated 6 April 2023.</p> <p>New to this? Start with our guide to <a href="/farmland-near-bangalore">managed farmland near Bangalore</a>.</p>
 <p>This is general information, not legal, tax or investment advice.</p>
 
@@ -95,7 +95,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":null,"s":[]},"h":49250,"d":{"r":["$"
 <p>Visiting the land is worthwhile at any stage, since looking costs nothing and commits you to nothing. Paying is the step that should wait.</p>
 
 <h2>How Arogya Vana fits</h2>
-<p>Arogya Vana is managed farmland at Kanugamakulapalle in Andhra Pradesh, just north of Bagepalli, about two hours from Bengaluru and 15 minutes from National Highway 44. It is agricultural land, so everything above is directly relevant to any non-resident who is considering it. Phase 1 is sold out. <a href="/farmlands/arogya-vana-phase-2">Arogya Vana Phase 2</a> covers 13 acres with 5,000+ trees planned, and plots are priced at ₹299 per sq. ft. Most plots are 4,400 sq. ft., which is ₹13,15,600 before stamp duty, registration and GST. See the <a href="/farmland-price-near-bangalore">farmland price guide</a>. Returns are not guaranteed.</p>
+<p>Arogya Vana is managed farmland at Kanugamakulapalle in Andhra Pradesh, just north of Bagepalli, about two hours from Bengaluru and 15 minutes from National Highway 44. It is agricultural land, so everything above is directly relevant to any non-resident who is considering it. You can see our <a href="/farmlands">farmland for sale near Bangalore</a> here. Phase 1 is sold out. <a href="/farmlands/arogya-vana-phase-2">Arogya Vana Phase 2</a> covers 13 acres with 5,000+ trees planned, and plots are priced at ₹299 per sq. ft. Most plots are 4,400 sq. ft., which is ₹13,15,600 before stamp duty, registration and GST. See the <a href="/farmland-price-near-bangalore">farmland price guide</a>. Returns are not guaranteed.</p>
 <p>Arogya Vana is agricultural land, so under the rule above an NRI or OCI cannot buy a plot here. If you are returning to India or your status is changing, ask your lawyer what applies to you before you pay anything.</p>
 <h2>Questions NRIs ask about farmland</h2><h3>Can an NRI buy agricultural land in India?</h3><p>No. Under the RBI's rules, NRIs and OCIs cannot buy agricultural land, plantation property or a farmhouse.</p><h3>Can an NRI inherit agricultural land?</h3><p>Yes. The RBI's guidance says inheritance is permitted.</p><h3>Can an NRI sell agricultural land they already hold?</h3><p>Only to a person resident in India, according to the RBI's guidance.</p><h3>I bought farmland before I moved abroad. Can I keep it?</h3><p>That depends on your facts. Ask a lawyer about holding it and selling it later.</p><h3>Can NRIs or OCIs buy a plot at Arogya Vana?</h3><p>No. Plots at Arogya Vana are agricultural land.</p>
 <p>Before you decide, go through our <a href="/before-you-buy-farmland">farmland buyer checklist</a>.</p>
